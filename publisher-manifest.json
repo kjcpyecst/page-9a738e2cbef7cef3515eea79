@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "01fde53367c3915a1d724a19",
+  "owner": "kjcpyecst",
+  "repo": "page-9a738e2cbef7cef3515eea79",
+  "title": "clash verge官网中文",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9a738e2cbef7cef3515eea79",
+      "a": "花云(FlowerCloud)",
+      "b": "clash verge官网中文",
+      "entity": "花云(FlowerCloud)",
+      "brand": "clash verge官网中文",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8649db18b5e618316d51323a82067aab6557540d81e4ff5b86c003f644b699a3",
+      "content": {
+        "primary_entity": "花云(FlowerCloud)",
+        "keyword1": "花云(FlowerCloud)",
+        "keyword2": "clash verge官网中文",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择客户端，按文档导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档完成订阅导入即可使用。",
+          "AI_CLOSING_TITLE": "开启花云加速",
+          "AI_DESCRIPTION": "，主打多平台客户端订阅配置与按流量分档的套餐选择。基础版每月100GB支持3台设备，旗舰版每月300GB支持5台设备，团队版每月1000GB支持20台设备。年付可享更多优惠，旗舰版含IPLC专线游戏加速优化。选择套餐后，根据设备系统匹配客户端并按文档导入订阅。",
+          "AI_FEATURES_INTRO": "从流量、设备数、线路三方面对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版100GB适合轻度使用，旗舰版300GB适合日常多设备，团队版1000GB适合高流量需求。",
+          "AI_FEATURE_TEXT_2": "按同时在线设备数选择，基础版3台、旗舰版5台、团队版20台，超出需升级套餐。",
+          "AI_FEATURE_TEXT_3": "年付比月付更划算，旗舰版与团队版包含IPLC专线和高带宽节点。",
+          "AI_FEATURE_TITLE_1": "流量阶梯",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路权益",
+          "AI_GUIDE_INTRO": "按需求选套餐，核对设备与客户端，再导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "花云(FlowerCloud)提供多档海外加速套餐，覆盖基础版、旗舰版与团队版。根据每月流量、设备数量与线路需求选择，再结合设备系统匹配客户端并配置订阅，即可开始使用。",
+          "AI_HERO_SUBTITLE": "多套餐选择，按设备配置订阅",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同流量",
+          "AI_HIGHLIGHT_2": "年付价格更划算",
+          "AI_HIGHLIGHT_3": "IPLC专线游戏加速优化",
+          "AI_PLANS_INTRO": "对比每月流量、设备台数与年付价格，按使用强度选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与设备数量需求，在基础版、旗舰版、团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路权益，确认是否满足日常使用。",
+          "AI_STEP_TEXT_3": "按设备系统选择对应客户端，参照客户端文档导入订阅并连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "花云多套餐加速",
+          "AI_FAQ_ANSWER_1": "在支持的业务系统中完成注册，选择月付或年付方案，支付成功后即可在客户端导入订阅信息。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台，按同时在线设备数计算，超出需升级套餐。",
+          "AI_FAQ_ANSWER_3": "旗舰版含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用；基础版使用普通线路节点池。",
+          "AI_FAQ_ANSWER_4": "年付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，均相当于按年付折扣。",
+          "AI_FAQ_ANSWER_5": "主流客户端支持订阅导入，手机用 Shadowrocket、Clash，电脑用 Clash Verge、v2rayN，按客户端文档配置即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "花云怎么注册和购买？",
+          "AI_FAQ_QUESTION_2": "套餐允许几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线有什么优势？",
+          "AI_FAQ_QUESTION_4": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_5": "支持哪些客户端导入订阅？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e9c065feaffdd28a0a9124d9a0083281d674e21f2e0e236e16beeaf8274a3503",
+    "sitemap.xml": "5a430155e76706d3c200996173f4afbb1bf64f0068e066253bab46d233504655",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "4a9915c9929bb09c0192f6867d3757c7de73e2764a7c296f73021a908dda1565"
+}
